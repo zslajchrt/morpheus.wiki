@@ -1,6 +1,6 @@
 Welcome to the morpheus wiki!
 
-* [[README|zslajchrt/morpheus/README.md]]
+* [README](zslajchrt/morpheus/README.md)
 
 - [ ] a bigger project
   - [ ] first subtask #1234
